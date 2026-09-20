@@ -2,6 +2,8 @@
 
 A hands-on cybersecurity lab built to practise network security monitoring, intrusion detection, SIEM integration, log analysis and SOC-style investigation.
 
+**Learning / lab period:** December 2025 – June 2026 (approximately 6 months of progressive cybersecurity study and hands-on practice). The repository was created later to document the work as a portfolio project.
+
 ## Project Overview
 
 This lab combines Kali Linux, Oracle VirtualBox, OWASP Juice Shop, Suricata IDS and Splunk. The goal was to build an isolated environment where web authentication activity could be generated, detected by an IDS and investigated in a SIEM.
