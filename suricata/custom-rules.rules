@@ -1,0 +1,8 @@
+# Custom Suricata rule created for the isolated OWASP Juice Shop lab.
+# Detect repeated POST requests to the Juice Shop login endpoint.
+# Threshold: 5 matching requests in 30 seconds from the same source.
+#
+# Lab/documentation copy. Interface and network variables should be adjusted
+# for the environment where the rule is tested.
+
+alert http any any -> any any (msg:"LAB Repeated Juice Shop Login Attempts"; flow:established,to_server; http.method; content:"POST"; http.uri; content:"/rest/user/login"; threshold:type threshold, track by_src, count 5, seconds 30; sid:1000001; rev:1;)
